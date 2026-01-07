@@ -1,1 +1,182 @@
-TODO
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Página de gerenciamento de dados e solicitação de exclusão de conta para o app Samay - Amiga Virtual (Teqbot.io)." />
+  <title>Gerenciamento de dados e exclusão de conta - Samay</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 2rem;
+      max-width: 900px;
+      margin-left: auto;
+      margin-right: auto;
+      background-color: #f9f9f9;
+      color: #222;
+    }
+    h1, h2, h3 { color: #003366; }
+    a { color: #0066cc; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    nav {
+      background-color: #003366;
+      color: white;
+      padding: 1rem;
+      margin-bottom: 2rem;
+      border-radius: 8px;
+    }
+    nav h1 { margin: 0; font-size: 1.4rem; }
+    .card {
+      background: #fff;
+      padding: 1.25rem;
+      border-radius: 10px;
+      box-shadow: 0 1px 6px rgba(0,0,0,0.08);
+      margin: 1rem 0;
+    }
+    .pill {
+      display: inline-block;
+      background: #e7f0ff;
+      color: #003366;
+      padding: 0.15rem 0.6rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      margin-left: 0.25rem;
+    }
+    ul { margin-top: 0.4rem; }
+    .muted { color: #555; font-size: 0.95rem; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 0.75rem;
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    th, td { padding: 0.75rem; border-bottom: 1px solid #eee; text-align: left; }
+    th { background: #f2f6ff; color: #003366; }
+    footer { margin-top: 2.5rem; font-size: 0.9rem; text-align: center; color: #555; }
+    code { background: #f1f1f1; padding: 0.1rem 0.25rem; border-radius: 4px; }
+  </style>
+</head>
+
+<body>
+  <nav>
+    <h1>Gerenciamento de dados e exclusão de conta</h1>
+  </nav>
+
+  <div class="card">
+    <p>
+      Esta página descreve como solicitar a <strong>exclusão da conta</strong> e a <strong>exclusão de dados</strong>
+      do aplicativo <strong>Samay - Amiga Virtual</strong> (desenvolvedor: <strong>Teqbot.io</strong>).
+    </p>
+    <p class="muted"><strong>Última atualização:</strong> 07 de janeiro de 2026</p>
+  </div>
+
+  <div class="card">
+    <h2>Como solicitar a exclusão da conta e dos dados</h2>
+    <p>Para solicitar a exclusão, envie um e-mail para:</p>
+    <p>
+      <strong><a href="mailto:teqbot.io59@gmail.com">teqbot.io59@gmail.com</a></strong>
+      <span class="pill">canal oficial</span>
+    </p>
+
+    <h3>Etapas</h3>
+    <ol>
+      <li>
+        Envie um e-mail com o assunto:
+        <strong>“Exclusão de conta e dados - Samay”</strong>.
+      </li>
+      <li>
+        No corpo do e-mail, informe:
+        <ul>
+          <li><strong>E-mail cadastrado</strong> no app (obrigatório).</li>
+          <li><strong>UUID</strong> da conta, se você tiver acesso (opcional, mas acelera a identificação).</li>
+          <li>Nome completo (opcional, se usado no cadastro).</li>
+        </ul>
+      </li>
+      <li>
+        Para segurança, podemos solicitar uma confirmação adicional para validar a titularidade
+        (por exemplo, responder ao e-mail a partir do e-mail cadastrado).
+      </li>
+      <li>
+        Após a validação, executamos a exclusão e enviamos uma confirmação por e-mail.
+      </li>
+    </ol>
+
+    <p class="muted">
+      Prazos típicos: confirmação de recebimento em até <strong>5 dias úteis</strong> e conclusão do processo em até
+      <strong>30 dias</strong>, contados após a validação de titularidade.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Quais dados são excluídos e quais podem ser mantidos</h2>
+    <p>
+      Abaixo está o detalhamento do que é tratado quando a exclusão é solicitada.
+      (Dados informados por você: <strong>nome</strong>, <strong>email</strong>, <strong>uuid</strong>.)
+    </p>
+
+    <table aria-label="Tabela de exclusão e retenção de dados">
+      <thead>
+        <tr>
+          <th>Tipo de dado</th>
+          <th>Status após a exclusão</th>
+          <th>Observações e retenção</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Nome</td>
+          <td><strong>Excluído</strong></td>
+          <td>Removido dos bancos de dados de produção associados à conta.</td>
+        </tr>
+        <tr>
+          <td>E-mail</td>
+          <td><strong>Excluído</strong></td>
+          <td>Removido dos bancos de dados de produção associados à conta.</td>
+        </tr>
+        <tr>
+          <td>UUID</td>
+          <td><strong>Excluído</strong></td>
+          <td>Removido dos bancos de dados de produção associados à conta.</td>
+        </tr>
+        <tr>
+          <td>Registros mínimos do pedido (ex.: e-mail de solicitação e resposta)</td>
+          <td><strong>Pode ser mantido</strong></td>
+          <td>
+            Mantido apenas para auditoria/segurança e para comprovar atendimento da solicitação, por até
+            <strong>90 dias</strong>. Após esse período, é excluído/anonimizado quando aplicável.
+          </td>
+        </tr>
+        <tr>
+          <td>Backups</td>
+          <td><strong>Pode ser mantido temporariamente</strong></td>
+          <td>
+            Cópias de segurança podem reter dados já excluídos por um período adicional de até
+            <strong>30 dias</strong>, até serem sobrescritas por rotina.
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p class="muted">
+      Se você precisar de um comprovante mais detalhado (por exemplo, data/hora da exclusão), solicite isso no mesmo e-mail.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Contato</h2>
+    <p>
+      Para solicitações relacionadas à exclusão de conta e dados do <strong>Samay - Amiga Virtual</strong>, contate:
+      <strong><a href="mailto:teqbot.io59@gmail.com">teqbot.io59@gmail.com</a></strong>
+    </p>
+    <p class="muted">Desenvolvedor: <strong>Teqbot.io</strong></p>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Teqbot.io — Todos os direitos reservados</p>
+  </footer>
+</body>
+</html>
